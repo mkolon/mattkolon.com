@@ -56,8 +56,16 @@ img, svg {
   display: block;
 }
 
+// The career timeline on the About page. It has no background of its
+// own, so it sits on the page like a transparent image; it runs 10%
+// wider than the text column it's in, bleeding evenly into both margins.
 .timeline-wrap {
-  margin: 24px 0;
+  width: 110%;
+  margin: 24px 0 24px -5%;
+}
+
+.timeline-wrap svg {
+  width: 100%;
 }
 
 .container {
